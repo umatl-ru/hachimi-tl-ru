@@ -67439,6 +67439,16 @@
       "size": 209855
     },
     {
+      "path": "assets/textures/outgame/campaign/mission/tex_campaign_mission_logo_00028.png",
+      "hash": "81431a45661a46bab0d8618b37df8a98ee65744b662d7c7adeb8254490b0d9e7",
+      "size": 658072
+    },
+    {
+      "path": "assets/textures/outgame/campaign/mission/thumb/tex_campaign_mission_list_00028.png",
+      "hash": "7bb76e4730bc13871f0cb6774666d342616db90b6cb668115e5ba6b509c948fe",
+      "size": 223791
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_1001_01.diff.png",
       "hash": "58e071e4cdb27a0e05f7792da6ad40b29263da8290eea8428f680c5a2c1b3f9c",
       "size": 168330
@@ -68017,16 +68027,6 @@
       "path": "assets/textures/outgame/comic/tex_comic_9008_01.diff.png",
       "hash": "d632c9859f6e7ce0f28791d5c486673c8f9e0e69db3e69a1833fe0cf54e0bf03",
       "size": 100960
-    },
-    {
-      "path": "assets/textures/outgame/compaign/mission/tex_campaign_mission_logo_00028.png",
-      "hash": "81431a45661a46bab0d8618b37df8a98ee65744b662d7c7adeb8254490b0d9e7",
-      "size": 658072
-    },
-    {
-      "path": "assets/textures/outgame/compaign/mission/thumb/tex_campaign_mission_list_00028.png",
-      "hash": "7bb76e4730bc13871f0cb6774666d342616db90b6cb668115e5ba6b509c948fe",
-      "size": 223791
     },
     {
       "path": "assets/textures/race/daily/tex_race_daily_00.png",
