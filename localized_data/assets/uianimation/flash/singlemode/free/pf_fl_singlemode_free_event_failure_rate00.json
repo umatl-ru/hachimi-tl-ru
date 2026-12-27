@@ -1,0 +1,41 @@
+{
+  "windows": {
+    "bundle_name": "BI7BPPOJDBOBOHJ5HC5ECF4VP3OWJN2R"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "17": {
+        "plane_param_list": {
+          "1": {
+            "position_offset": {
+              "x": 1.0,
+              "y": -8.0,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "13": {
+        "text_param_list": {
+          "0": {
+            "text": "ход(а)"
+          }
+        }
+      },
+      "14": {
+        "text_param_list": {
+          "0": {
+            "text": "Все тренировки"
+          }
+        }
+      },
+      "15": {
+        "text_param_list": {
+          "0": {
+            "text": "Скорость"
+          }
+        }
+      }
+    }
+  }
+}

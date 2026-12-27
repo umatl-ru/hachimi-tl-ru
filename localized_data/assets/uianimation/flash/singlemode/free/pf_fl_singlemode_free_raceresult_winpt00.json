@@ -1,0 +1,25 @@
+{
+  "windows": {
+    "bundle_name": "OSX6FG237YKYJNL3VX2WFFDKXS7M64WV"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "1": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 1.28571,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 26.44444,
+              "y": 9.0,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

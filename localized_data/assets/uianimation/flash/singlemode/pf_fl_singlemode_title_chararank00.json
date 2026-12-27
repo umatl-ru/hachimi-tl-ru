@@ -1,0 +1,132 @@
+{
+  "windows": {
+    "bundle_name": "EM3BQJYO2HQEHBROGEVDFFIUVDC2BIHI"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "7": {
+            "anim_scale_adj": {
+              "x": -0.06,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -102.30319,
+              "y": 3.92629,
+              "z": 0
+            }
+          },
+          "8": {
+            "anim_scale_adj": {
+              "x": -0.06,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 80.00532,
+              "y": 3.92629,
+              "z": 0
+            }
+          },
+          "0": {
+            "anim_scale_adj": {
+              "x": 0.38368,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -51.5749,
+              "y": 122.46733,
+              "z": 0
+            }
+          },
+          "9": {
+            "anim_scale_adj": {
+              "x": -0.13297,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -19.27201,
+              "y": -117.18921,
+              "z": 0
+            }
+          },
+          "2": {
+            "anim_scale_adj": {
+              "x": -0.13297,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -109.12496,
+              "y": 2.50152,
+              "z": 0
+            }
+          },
+          "3": {
+            "anim_scale_adj": {
+              "x": -0.13297,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 92.82896,
+              "y": 2.50152,
+              "z": 0
+            }
+          },
+          "1": {
+            "anim_scale_adj": {
+              "x": 0.27665,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -17.88582,
+              "y": 2.50152,
+              "z": 0
+            }
+          },
+          "4": {
+            "anim_scale_adj": {
+              "x": -0.13297,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -109.3156,
+              "y": -116.03951,
+              "z": 0
+            }
+          },
+          "5": {
+            "anim_scale_adj": {
+              "x": 0.14778,
+              "y": 0.0528,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.0,
+              "y": -116.03951,
+              "z": 0
+            },
+            "position_offset": {
+              "x": 56.41725,
+              "y": -15.5,
+              "z": 0.0
+            }
+          },
+          "6": {
+            "anim_pos_offset_adj": {
+              "x": 0,
+              "y": -50000
+            }
+          }
+        }
+      }
+    }
+  }
+}

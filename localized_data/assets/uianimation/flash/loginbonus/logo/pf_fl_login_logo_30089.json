@@ -1,0 +1,100 @@
+{
+  "windows": {
+    "bundle_name": "5S3LGANRPT6V5KGEYMSRRLHSNYLGASPA"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "18": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.69517,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -15.97674,
+              "y": -7.33358,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "17": {
+        "plane_param_list": {
+          "0": {
+            "position_offset": {
+              "x": -15.69809,
+              "y": -2.25331,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "16": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.80348,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -17.11797,
+              "y": -3.2106,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "15": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 1.24652,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 6.49567,
+              "y": -10.55891,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "14": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.70163,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 15.2708,
+              "y": -5.86082,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.76969,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 39.69789,
+              "y": -5.0,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "windows": {
+    "bundle_name": "67BZHHHO7MS5BE7VVDBGZOCV4OBO6Z3L"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "6": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 2.01923,
+              "y": 1.5,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 0.37143,
+              "y": -1.0,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "8": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 2.51724,
+              "y": 1.57692,
+              "z": 1.0
+            }
+          }
+        }
+      },
+      "14": {
+        "text_param_list": {
+          "0": {
+            "text": "Шкала дружбы"
+          }
+        }
+      }
+    }
+  }
+}

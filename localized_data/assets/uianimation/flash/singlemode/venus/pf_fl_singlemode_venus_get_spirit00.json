@@ -1,0 +1,20 @@
+{
+  "windows": {
+    "bundle_name": "YO722TVYNLOBCNSAWNGNYATFQBA2ZSIB"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "1": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.87685,
+              "y": 0.799,
+              "z": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

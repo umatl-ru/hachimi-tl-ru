@@ -1,0 +1,95 @@
+{
+  "windows": {
+    "bundle_name": "3IN7J3PEHXOPO27YFRPU3ZEMD4RTP2B4"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "18": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.69517,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -15.38264,
+              "y": -5.86819,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "17": {
+        "plane_param_list": {
+          "0": {
+            "position_offset": {
+              "x": -15.08984,
+              "y": -0.78792,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "16": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.80348,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -16.60395,
+              "y": -1.74521,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "15": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 1.24652,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 6.82699,
+              "y": -9.09352,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "14": {
+        "plane_param_list": {
+          "0": {
+            "position_offset": {
+              "x": 36.59647,
+              "y": -4.77909,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "3": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.7603,
+              "y": 0.679,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -0.44653,
+              "y": -0.5,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

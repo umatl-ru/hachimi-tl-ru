@@ -1,0 +1,23 @@
+{
+  "windows": {
+    "bundle_name": "3ZTMV4BQMXLKJZJXZ7EH32UUY6ROCQCL"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "7": {
+        "text_param_list": {
+          "0": {
+            "text": "Осталось"
+          }
+        }
+      },
+      "4": {
+        "text_param_list": {
+          "0": {
+            "text": "Конец"
+          }
+        }
+      }
+    }
+  }
+}

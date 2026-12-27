@@ -1,0 +1,32 @@
+{
+  "windows": {
+    "bundle_name": "CNOLPSRGMGRX2ODJ4VFIZHYCP5IXHBOJ"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "2": {
+            "anim_scale_adj": {
+              "x": 0.29087,
+              "y": 0.0,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.0,
+              "y": -6.5,
+              "z": 0
+            }
+          }
+        }
+      },
+      "10": {
+        "text_param_list": {
+          "0": {
+            "text": "Скорость"
+          }
+        }
+      }
+    }
+  }
+}

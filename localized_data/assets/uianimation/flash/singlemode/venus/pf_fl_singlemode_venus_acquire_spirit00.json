@@ -1,0 +1,57 @@
+{
+  "windows": {
+    "bundle_name": "Y6TW6CVNHL5W2PH5VVXBOZATSNLJBP2E"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "2": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.88775,
+              "y": 0.764,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -0.04303,
+              "y": 0.0,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "5": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.87618,
+              "y": 0.764,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 0.21799,
+              "y": -0.45,
+              "z": 0.0
+            }
+          }
+        }
+      },
+      "7": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.87618,
+              "y": 0.764,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": -0.17439,
+              "y": -0.25,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "windows": {
+    "bundle_name": "6CLNATEHRGKYJM5ET3KVAXI2ASVEGPZM"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "6": {
+            "anim_pos_offset_adj": {
+              "x": 0,
+              "y": -50000
+            }
+          },
+          "4": {
+            "anim_scale_adj": {
+              "x": 0.03182,
+              "y": 0.0,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 10.63389,
+              "y": -0.05,
+              "z": 0
+            }
+          },
+          "5": {
+            "anim_pos_offset_adj": {
+              "x": -10.39963,
+              "y": 1.3,
+              "z": 0
+            }
+          },
+          "7": {
+            "anim_scale_adj": {
+              "x": 0.27707,
+              "y": 0.025,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -73.17851,
+              "y": 0.05,
+              "z": 0
+            }
+          },
+          "8": {
+            "anim_scale_adj": {
+              "x": 0.17987,
+              "y": 0.025,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -35.66049,
+              "y": 0.05,
+              "z": 0
+            }
+          },
+          "9": {
+            "anim_scale_adj": {
+              "x": 0.07955,
+              "y": 0.025,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -5.21087,
+              "y": 0.05,
+              "z": 0
+            }
+          },
+          "10": {
+            "anim_scale_adj": {
+              "x": 0.04773,
+              "y": 0.025,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 1.03177,
+              "y": 0.05,
+              "z": 0
+            }
+          },
+          "11": {
+            "anim_scale_adj": {
+              "x": 0.025,
+              "y": 0.025,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 13.08061,
+              "y": -0.9,
+              "z": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

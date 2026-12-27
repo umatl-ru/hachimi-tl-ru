@@ -1,0 +1,27 @@
+{
+  "windows": {
+    "bundle_name": "MNEZV42T4BERMGIWG45IALWK3XX5U6VK"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "1": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 1.28955,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        }
+      },
+      "13": {
+        "text_param_list": {
+          "0": {
+            "text": "Подсказка навыка"
+          }
+        }
+      }
+    }
+  }
+}

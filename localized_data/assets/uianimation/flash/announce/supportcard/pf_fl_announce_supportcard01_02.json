@@ -1,0 +1,78 @@
+{
+  "windows": {
+    "bundle_name": "GQIVQGZGJVUZ4C2M77SLARJGB27EOQ7U"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "2": {
+            "anim_scale_adj": {
+              "x": 0.28544,
+              "y": 0.58051,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.5107,
+              "y": 0.0,
+              "z": 0
+            },
+            "position_offset": {
+              "x": -0.55,
+              "y": 9.30219,
+              "z": 0.0
+            }
+          },
+          "3": {
+            "anim_scale_adj": {
+              "x": 0.16299,
+              "y": 0.33149,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.52139,
+              "y": 8.83437,
+              "z": 0
+            }
+          },
+          "6": {
+            "anim_scale_adj": {
+              "x": 0.0,
+              "y": 0.30685,
+              "z": 0
+            },
+            "position_offset": {
+              "x": -1.0,
+              "y": 10.95752,
+              "z": 0.0
+            }
+          },
+          "7": {
+            "anim_scale_adj": {
+              "x": 0.0,
+              "y": 0.23748,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": -0.5,
+              "y": 10.49313,
+              "z": 0
+            }
+          },
+          "8": {
+            "anim_scale_adj": {
+              "x": 0.0,
+              "y": 0.43028,
+              "z": 0
+            },
+            "position_offset": {
+              "x": -1.0,
+              "y": 10.99825,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

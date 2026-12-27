@@ -1,0 +1,25 @@
+{
+  "windows": {
+    "bundle_name": "IKJCHXWIX7M4OUDGQIJNOF5XKUQ3SJDU"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "0": {
+            "anim_scale_adj": {
+              "x": 0.0612,
+              "y": 0.06306,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.02883,
+              "y": 1.0,
+              "z": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

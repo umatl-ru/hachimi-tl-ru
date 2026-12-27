@@ -1,0 +1,32 @@
+{
+  "windows": {
+    "bundle_name": "5A3XT5TEJR4XXUBLPMTG2XQ7ZXNT4TQS"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "0": {
+        "plane_param_list": {
+          "1": {
+            "anim_scale_adj": {
+              "x": 0.29245,
+              "y": 0.0,
+              "z": 0
+            },
+            "anim_pos_offset_adj": {
+              "x": 0.78173,
+              "y": 0.0,
+              "z": 0
+            }
+          }
+        }
+      },
+      "13": {
+        "text_param_list": {
+          "0": {
+            "text": "ход(а)"
+          }
+        }
+      }
+    }
+  }
+}

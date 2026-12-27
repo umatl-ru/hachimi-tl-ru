@@ -1,0 +1,25 @@
+{
+  "windows": {
+    "bundle_name": "M2WPPY53WP4EINOAS2W7OMHIVD3HJHB4"
+  },
+  "data": {
+    "motion_parameter_list": {
+      "4": {
+        "plane_param_list": {
+          "0": {
+            "scale": {
+              "x": 0.55166,
+              "y": 0.499,
+              "z": 1.0
+            },
+            "position_offset": {
+              "x": 7.68864,
+              "y": -11.3,
+              "z": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
