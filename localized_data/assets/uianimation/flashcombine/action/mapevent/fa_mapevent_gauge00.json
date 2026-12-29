@@ -1,0 +1,107 @@
+{
+  "windows": {
+    "bundle_name": "3XUISNCYZT4UOIKPA63A7XBFWBSDVIP2"
+  },
+  "data": {
+    "an_root": {
+      "motion_parameter_list": {
+        "13": {
+          "plane_param_list": {
+            "0": {
+              "scale": {
+                "x": 0.82313,
+                "y": 0.82631,
+                "z": 1.0
+              },
+              "position_offset": {
+                "x": 0.08674,
+                "y": 4.16602,
+                "z": 0.0
+              }
+            }
+          }
+        },
+        "3": {
+          "plane_param_list": {
+            "0": {
+              "scale": {
+                "x": 0.81746,
+                "y": 0.81382,
+                "z": 1.0
+              },
+              "position_offset": {
+                "x": -1.32857,
+                "y": 5.24602,
+                "z": 0.0
+              }
+            }
+          }
+        },
+        "0": {
+          "plane_param_list": {
+            "2": {
+              "anim_pos_offset_adj": {
+                "x": 64.0,
+                "y": 0.0,
+                "z": 0
+              }
+            },
+            "3": {
+              "position_offset": {
+                "x": -64.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            "4": {
+              "anim_pos_offset_adj": {
+                "x": 64.0,
+                "y": 0.0,
+                "z": 0
+              }
+            },
+            "5": {
+              "anim_pos_offset_adj": {
+                "x": -64.0,
+                "y": 0.0,
+                "z": 0
+              }
+            }
+          }
+        },
+        "2": {
+          "plane_param_list": {
+            "0": {
+              "scale": {
+                "x": 1.16466,
+                "y": 1.16814,
+                "z": 1.0
+              },
+              "position_offset": {
+                "x": -0.51517,
+                "y": 3.51278,
+                "z": 0.0
+              }
+            }
+          }
+        },
+        "1": {
+          "plane_param_list": {
+            "0": {
+              "scale": {
+                "x": 0.81831,
+                "y": 0.81818,
+                "z": 1.0
+              },
+              "position_offset": {
+                "x": 0.17922,
+                "y": 1.74167,
+                "z": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

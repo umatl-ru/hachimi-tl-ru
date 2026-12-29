@@ -289,6 +289,36 @@
       "size": 519088
     },
     {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_all_target_achieve00_0.diff.png",
+      "hash": "ef21281b7979e337ec1d86ac5afd2f3ed008081ea43a908eec63510219421198",
+      "size": 135324
+    },
+    {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_forward_movement00_0.diff.png",
+      "hash": "c3604ba4c75c7ef323625ce701fe8cafbf2e6a19576962f10292bf6e74b86375",
+      "size": 321841
+    },
+    {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_gauge00_0.diff.png",
+      "hash": "726f8a50634e4d2e8e06151cf1852b348804c8351834609ef2b20473909da9fc",
+      "size": 512493
+    },
+    {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_login00_0.diff.png",
+      "hash": "7c1f7f27efe1d5fba22214c08825d06e0ee61cacb8b58c51081bf56e7509917f",
+      "size": 230236
+    },
+    {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_target_achieve00_0.diff.png",
+      "hash": "2e890b6c219562c288dd07f6b79e981d1bcab46b11eaf8f4f7db78f206a122fc",
+      "size": 175397
+    },
+    {
+      "path": "assets/an_texture_sets/tx_uTex_fl_mapevent_title_get_reward00_0.diff.png",
+      "hash": "3c26d59528483bc4635082da27920e079b4b0da921967bd639892225590d978e",
+      "size": 171713
+    },
+    {
       "path": "assets/an_texture_sets/tx_uTex_fl_singlemode_free_raceresult_winpt01_0.diff.png",
       "hash": "a679aa484616e3ad55d596d7ede33d3a02b8ae1d44cb48dd9cdca04d14c11699",
       "size": 10397
@@ -69324,6 +69354,76 @@
       "size": 87666
     },
     {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_01.png",
+      "hash": "e76e14bc6049f77a2c6f05320b64b29c1fccffac8382f9e7b176ac4b6a937cf5",
+      "size": 41273
+    },
+    {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_02.png",
+      "hash": "32b5a6f0bf58ae5061e30640a89c8e7a9872f9a3bf427264b80a2ba060676419",
+      "size": 42204
+    },
+    {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_03.png",
+      "hash": "da3c48ba543822a344159d92f3697ec0ce094c4d726aad1d52b923f02b1911f2",
+      "size": 40429
+    },
+    {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_04.png",
+      "hash": "8805a38a8b9ae66fc00ab0450ad8134c993e8d66f242373a0633bd3c825f0433",
+      "size": 47075
+    },
+    {
+      "path": "assets/textures/mapevent/0001/tex_mapevent_logo_0001.png",
+      "hash": "c05831491695ba213f8ade6c686aacbffd45214540bfc888b15ac57669335549",
+      "size": 439801
+    },
+    {
+      "path": "assets/textures/mapevent/0001/tex_mapevent_logo_0001_02.png",
+      "hash": "f4999e4d0b8c02598f2a74f8740a59fec2612d4f92cd4285f014dc6880071350",
+      "size": 1090512
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_bg_mapevent_preview_0001_01.diff.png",
+      "hash": "ce29f88c793f9fc36d2fa3f5bed72814d31ceac6e76be9fbe8ae0564dc1ecbec",
+      "size": 131849
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_bg_mapevent_preview_0001_02.diff.png",
+      "hash": "ce29f88c793f9fc36d2fa3f5bed72814d31ceac6e76be9fbe8ae0564dc1ecbec",
+      "size": 131849
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_bg_mapevent_preview_0001_03.diff.png",
+      "hash": "ce29f88c793f9fc36d2fa3f5bed72814d31ceac6e76be9fbe8ae0564dc1ecbec",
+      "size": 131849
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_bg_mapevent_preview_0001_04.diff.png",
+      "hash": "ce29f88c793f9fc36d2fa3f5bed72814d31ceac6e76be9fbe8ae0564dc1ecbec",
+      "size": 131849
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_deco_mapevent_area_0001_02.diff.png",
+      "hash": "59a8e37b26d8e5e767c96778014953d843eb7c5a0591a344535ac79fc29c896d",
+      "size": 12031
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_deco_mapevent_area_0001_03.diff.png",
+      "hash": "b43bd400254ff49fa0e7900224c3f3895f9be03b58ed738f12fd45575d7448e7",
+      "size": 11823
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_deco_mapevent_completed_0001_01.diff.png",
+      "hash": "9bc8d362e0c36e581bfce0f2fb8483673bb4efd379228bd7d99109042399200d",
+      "size": 98077
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_deco_mapevent_ending_0001_01.diff.png",
+      "hash": "23fded88dac787252815838b49c174761b5e2170a6d49c472343c5ce98a70e17",
+      "size": 525101
+    },
+    {
       "path": "assets/textures/outgame/banner/img_bnr_home_900001.png",
       "hash": "31abaad2fd635f926da84f468de7aff736474f6fc3549c0d3ee04f4e4def7a30",
       "size": 212048
@@ -70149,6 +70249,36 @@
       "size": 2001
     },
     {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_all_target_achieve00.json",
+      "hash": "3c5993350ed97cb2077207260eadfde5240a81d9469809241e466887747d54e7",
+      "size": 4308
+    },
+    {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_forward_movement00.json",
+      "hash": "54e277e010380ab5c9239b9d12f2af7d1abba3b5c417b9e47786407bddad4015",
+      "size": 6750
+    },
+    {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_gauge00.json",
+      "hash": "73b106410fe7fc0cc1dc191c24a5ac652ee52df072f551b14335db809ff53aa3",
+      "size": 2239
+    },
+    {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_login00.json",
+      "hash": "1ff6bcbacdafb8345de6a02ce5ca3100b5bc8e476d7f940ae10e07a42b4454ce",
+      "size": 6754
+    },
+    {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_target_achieve00.json",
+      "hash": "cff17af0d64e947a6b082cc934113232c6e92201c3e07185a636ce9c503e08ce",
+      "size": 363
+    },
+    {
+      "path": "assets/uianimation/flash/mapevent/pf_fl_mapevent_title_get_reward00.json",
+      "hash": "a3aa33cd5f7c28756190d62f129a445e3682aa13019e7ae673ef5ccf64170eff",
+      "size": 5066
+    },
+    {
       "path": "assets/uianimation/flash/singlemode/free/pf_fl_singlemode_free_event_dnranking00.json",
       "hash": "1c785702efd82ee092659b70d9fa690dcd8696af3b69b29c5df7aa22b33b4b3b",
       "size": 763
@@ -70447,6 +70577,36 @@
       "path": "assets/uianimation/flashcombine/action/loginbonus/logo/fa_login_logo_30090.json",
       "hash": "3792f2d602e08dcec0f7434613cf029ab031b0bb125d66d0b46bd42d66b0d728",
       "size": 2202
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_all_target_achieve00.json",
+      "hash": "9f0e154a105924771c49acff19f32547bd5e2a2cb73be45102f7019a771adc04",
+      "size": 4721
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_forward_movement00.json",
+      "hash": "35509ef5c3196f1e3b4942405fe5ac54ac7d08e3478980c75894d22505247316",
+      "size": 7387
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_gauge00.json",
+      "hash": "af068eb3f33974000b8b40923a0dada56bd062d2d6ed8a0a3eba540c2463714b",
+      "size": 2460
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_login00.json",
+      "hash": "c0a87cbf729981731f2249f28fb5e81fa52cd8b95e1c504643c6a39506420a27",
+      "size": 7391
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_target_achieve00.json",
+      "hash": "0a97ab60caad269b9d469af2f168fd978f8ad62be8ac954c06cdab4997b8396c",
+      "size": 414
+    },
+    {
+      "path": "assets/uianimation/flashcombine/action/mapevent/fa_mapevent_title_get_reward00.json",
+      "hash": "810d83129bce9c068ad6319bc754786079f69ef32b4ac715dea3fb177e20a06f",
+      "size": 5497
     },
     {
       "path": "assets/uianimation/flashcombine/action/singlemode/idlesinglemode/fa_singlemode_idlesinglemode_txt_self_training00.json",
